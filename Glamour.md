@@ -9,7 +9,8 @@ Load `Magritte-GT`. Uses all descriptions tagged `<magritteActionDescription>`
 ## Transformations
 There are a few options:
 - If all clients of a presentation will use the transformed object, use `#send:` e.g. `a list send: [ :versionNumber | [ db backupVersion: versionNumber ]`
-- If you want to change the incoming entity of a presentation, send `#transformed:` to the transmission e.g. ```smalltalk
+- If you want to change the incoming entity of a presentation, send `#transformed:` to the transmission e.g. 
+```smalltalk
 browser transmit
 	from: #transformation port: #acceptedCode;
 	from: #backups;
