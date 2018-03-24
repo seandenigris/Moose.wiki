@@ -54,4 +54,4 @@ a pharoScript
 |Columns,Unequal|`#column: #name span: factorNumber`|1|
 |Accept Code & Transmit|See above|1|
 |Change Item Appearance|`a list format: aBlock`|1|
-|Change Entity to Display|[See above](#transformations)||
+|Transform (all three methods)|[See above](#transformations)|2|
